@@ -104,7 +104,8 @@ data, confidential documents, credentials, tokens, and licensed source material.
 smallest synthetic example possible.
 
 Do not disclose exploitable security details in a public issue. Follow the applicable product
-Security Policy or contact `pcssakinc@gmail.com`.
+Security Policy or contact `support@pcssak.com`. For access, correction, deletion, or other
+privacy-rights requests, contact `privacy@pcssak.com`.
 
 ---
 
@@ -166,4 +167,5 @@ Windows용 **OKLCH 색상 팔레트 생성·WCAG 명암 대비 검사 도구**�
 
 오류 제보에서는 개인정보, 실제 파일명과 전체 경로, 고객 자료, 회사 비밀, 자격증명과 토큰을
 제거하고 가장 작은 합성 예제를 사용하세요. 악용 가능한 보안 문제는 공개 Issue에 올리지 말고
-각 제품의 보안 정책을 따르거나 `pcssakinc@gmail.com`으로 알려주세요.
+각 제품의 보안 정책을 따르거나 `support@pcssak.com`으로 알려주세요. 개인정보 열람·정정·삭제
+등의 권리 요청은 `privacy@pcssak.com`으로 보내주세요.
