@@ -1,8 +1,9 @@
 # 2026-08-22 21:48 KST - GitHub 공개 명칭·언어 진입 표준화
 
-- 상태: 로컬 검증 완료, 공개 반영 대기
+- 상태: 원격 브랜치·Draft PR 인계 완료, 병합·출시 대기
 - 작업 브랜치: `codex/github-public-naming-20260822`
-- 외부 공개·릴리스·병합·푸시: 실행하지 않음
+- 외부 공개·릴리스·병합: 실행하지 않음
+- 문서 브랜치 푸시·Draft PR: 완료
 - GitHub Actions: 실행하지 않음
 
 ## 작업 목적
@@ -36,10 +37,10 @@ PCSSAK GitHub 공개 제품 허브와 다섯 제품 릴리스 저장소의 첫 �
 
 ## GitHub 공개 메타데이터 감사
 
-현재 여섯 저장소 중 `pcssak-pc-optimizer-releases`의 description만 한국어이며,
-`pcssak-gongyu-releases`는 다른 제품과 문장 구조가 다르다. description은 Git 파일이
-아니므로 이번 로컬 브랜치에서 바꿀 수 없고, 공개 변경 승인 시 다음 영어 문구를 별도로
-적용해야 한다.
+감사 당시 여섯 저장소 중 `pcssak-pc-optimizer-releases`의 description만 한국어였으며,
+`pcssak-gongyu-releases`는 다른 제품과 문장 구조가 달랐다. 관리자의 공개 GitHub 영어
+정리 요청에 따라 다음 문구를 각 저장소 description에 한 번씩 적용하고 다시 조회해
+일치함을 확인했다.
 
 - `pcssak-gongyu-releases`: `Official PCssak Gongyu Free Early Access downloads, documentation, verification, and feedback.`
 - `pcssak-pc-optimizer-releases`: `Official PCssak Free Early Access release preparation, documentation, verification, and feedback.`
@@ -59,8 +60,33 @@ PCSSAK GitHub 공개 제품 허브와 다섯 제품 릴리스 저장소의 첫 �
 
 ## 남은 작업
 
-1. 각 저장소의 로컬 차이를 사람이 검토한다.
-2. 승인 후 저장소별 독립 PR로 나누고, PCssak 준비 저장소의 `README.ko.md`를 먼저
-   반영한 뒤 제품 허브를 반영해 임시 404를 만들지 않는다.
-3. PR 병합과 별도로 위 두 description을 GitHub 저장소 설정에서 한 번씩 변경한다.
-4. 공개 반영 뒤 익명 브라우저에서 허브·언어 링크·릴리스 링크를 최소 요청으로 확인한다.
+1. 아래 Draft PR을 사람이 최종 검토한다.
+2. 공개 반영 승인을 받은 뒤 제품 저장소 PR을 먼저 병합하고 제품 허브 PR을 마지막에
+   병합해 임시 404를 만들지 않는다.
+3. 공개 반영 뒤 익명 브라우저에서 허브·언어 링크·릴리스 링크를 최소 요청으로 확인한다.
+
+## 22:09 KST 원격 인계 완료
+
+- 여섯 로컬 커밋과 원격 작업 브랜치 SHA 일치 확인
+- 여섯 작업 트리 깨끗함 확인
+- 여섯 Draft PR 모두 `CLEAN` 확인
+- 자동 실행 워크플로 파일이 없어 GitHub Actions 사용 0건
+- Biuja `main`의 별도 개인정보처리방침 커밋과 이번 README 변경이 겹치지 않으며 Draft PR
+  병합 상태가 `CLEAN`임을 확인
+- 인계 기록 커밋에서 Git 작성자 로컬 설정 누락을 발견했다. 전역 설정은 변경하지 않고
+  기존 이력과 같은 `PCSSAK <support@pcssak.com>`을 이 저장소에만 설정해 해결했다.
+
+### Draft PR
+
+- 제품 허브: <https://github.com/pcssakinc/pcssakinc/pull/4>
+- Palette: <https://github.com/pcssakinc/pcssak-palette-releases/pull/5>
+- Biuja: <https://github.com/pcssakinc/pcssak-biuja-releases/pull/6>
+- Gongyu: <https://github.com/pcssakinc/pcssak-gongyu-releases/pull/2>
+- Jamak: <https://github.com/pcssakinc/pcssak-jamak-releases/pull/1>
+- PCssak 배포 준비: <https://github.com/pcssakinc/pcssak-pc-optimizer-releases/pull/4>
+
+### 승인 경계
+
+- PR 병합, 공개 릴리스, 태그, 설치 파일, 서명, 홈페이지 공개 게이트는 변경하지 않았다.
+- GitHub에는 영어 정본과 실제 존재하는 한국어 문서만 연결했다. 검증되지 않은 번역은
+  검색 유입을 위해 임의 생성하지 않는다.
