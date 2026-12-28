@@ -9,25 +9,11 @@ committing to a change.
 - [한국어 제품 허브](https://pcssak.co.kr/)
 
 > [!IMPORTANT]
-> PCssak Palette, PCssak Biuja, and PCssak Gongyu are currently **Free Early Access** releases below version 1.0.
+> PCssak Biuja and PCssak Gongyu are currently **Free Early Access** releases below version 1.0.
 > No account or payment is required for the current public builds. Features, interfaces,
 > translations, and supported environments may change, and undiscovered defects may remain.
 
 ## Official products
-
-### PCssak Palette
-
-A Windows **OKLCH color palette generator and WCAG contrast checker**. It creates an 11-step
-OKLCH ramp, reviews contrast and approximate color-vision confusion risks, and exports CSS.
-
-- **Product:** [English](https://pcssak.com/palette) · [한국어](https://pcssak.co.kr/palette)
-- **Download and verification:** [English](https://palette.pcssak.com/en/download) · [한국어](https://palette.pcssak.com/download)
-- **User guide:** [English](https://pcssak.com/guide) · [한국어](https://pcssak.co.kr/guide)
-- **Latest release:** [GitHub Releases](https://github.com/pcssakinc/pcssak-palette-releases/releases/latest)
-- **Verify SHA-256:** [SHA256SUMS.txt](https://github.com/pcssakinc/pcssak-palette-releases/releases/latest/download/SHA256SUMS.txt)
-- **Feedback:** [English](https://palette.pcssak.com/en/feedback) · [한국어](https://palette.pcssak.com/feedback)
-- **Documents:** [Known limitations](https://github.com/pcssakinc/pcssak-palette-releases/blob/main/docs/KNOWN-LIMITATIONS.md) · [Support](https://github.com/pcssakinc/pcssak-palette-releases/blob/main/SUPPORT.md) · [Security](https://github.com/pcssakinc/pcssak-palette-releases/blob/main/SECURITY.md)
-- **Policies:** [Privacy](https://palette.pcssak.com/en/privacy) · [EULA](https://palette.pcssak.com/en/eula)
 
 ### PCssak Biuja
 
@@ -92,11 +78,10 @@ signing.
 
 In the current public builds:
 
-- Palette color and image analysis, Biuja file-organization operations, and Gongyu sharing and SSH
-  configuration run locally. Gongyu sends SMB and SSH/SFTP traffic only when the user connects PCs
-  on the same trusted LAN.
+- Biuja file-organization operations and Gongyu sharing and SSH configuration run locally. Gongyu
+  sends SMB and SSH/SFTP traffic only when the user connects PCs on the same trusted LAN.
 - There is no PCSSAK account, advertising, usage analytics, tracking, or automatic crash upload.
-- User images, palettes, and file contents are not uploaded to a PCSSAK cloud service for processing.
+- User files and file contents are not uploaded to a PCSSAK cloud service for processing.
 - Some apps may contact the official GitHub release service for update checks and user-approved
   downloads. Gongyu 0.1.0 has no automatic updater; its product page links to the fixed GitHub
   release instead.
@@ -112,7 +97,7 @@ The product release repositories are public so users can obtain official binarie
 documentation, release notes, and feedback routes. They are **not application source-code
 repositories**, and their public visibility does not make the applications open source.
 
-PCssak Palette, PCssak Biuja, and PCssak Gongyu binaries are proprietary software licensed under
+PCssak Biuja and PCssak Gongyu binaries are proprietary software licensed under
 their respective EULAs. Third-party open-source components remain governed by their own licenses,
 copyrights, source obligations, and notices included with each distribution. Gongyu publishes the
 exact MPL-2.0 source archive required for its version together with the installer and notices.
@@ -140,23 +125,9 @@ PCSSAK은 사용자가 변경을 실행하기 전에 결과를 확인하고, 가
 - [한국어 제품 허브](https://pcssak.co.kr/)
 - [영문 제품 허브](https://pcssak.com/)
 
-PCssak Palette, PCssak Biuja와 PCssak Gongyu는 현재 모두 정식 1.0 이전의 **무료 Early Access**입니다.
+PCssak Biuja와 PCssak Gongyu는 현재 모두 정식 1.0 이전의 **무료 Early Access**입니다.
 현재 공개 버전은 계정이나 결제를 요구하지 않습니다. 기능·화면·번역·지원 환경이 변경될 수
 있으며 아직 발견되지 않은 오류가 남아 있을 수 있습니다.
-
-### PCssak Palette
-
-Windows용 **OKLCH 색상 팔레트 생성·WCAG 명암 대비 검사 도구**입니다. 11단계 OKLCH 램프를
-만들고 명암 대비와 근사 색각 혼동 위험을 확인한 뒤 CSS로 저장할 수 있습니다.
-
-- [제품 소개](https://pcssak.co.kr/palette)
-- [다운로드·검증](https://palette.pcssak.com/download)
-- [사용 설명서](https://pcssak.co.kr/guide)
-- [최신 공식 릴리스](https://github.com/pcssakinc/pcssak-palette-releases/releases/latest)
-- [SHA256SUMS.txt](https://github.com/pcssakinc/pcssak-palette-releases/releases/latest/download/SHA256SUMS.txt)
-- [피드백](https://palette.pcssak.com/feedback)
-- [알려진 한계](https://github.com/pcssakinc/pcssak-palette-releases/blob/main/docs/KNOWN-LIMITATIONS.ko.md)
-- [개인정보처리방침](https://palette.pcssak.com/privacy) · [EULA](https://palette.pcssak.com/eula)
 
 ### PCssak Biuja
 
@@ -205,7 +176,7 @@ VPN·터널, 인터넷 직접 접속과 라우터 포트포워딩은 지원하�
 저장소입니다. 애플리케이션 소스 저장소가 아니며, 저장소가 공개되어 있다는 이유로 앱이
 오픈소스가 되는 것은 아닙니다.
 
-세 프로그램의 바이너리는 각 제품 EULA에 따라 제공되는 독점 소프트웨어입니다. 제3자 오픈소스
+두 프로그램의 바이너리는 각 제품 EULA에 따라 제공되는 독점 소프트웨어입니다. 제3자 오픈소스
 구성요소에는 해당 구성요소의 라이선스와 고지문이 그대로 적용됩니다. Gongyu는 해당 버전의
 MPL-2.0 원본 묶음과 고지문을 설치 파일과 함께 제공합니다.
 
